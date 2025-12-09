@@ -1,0 +1,3 @@
+1 | laiba | 2024
+1001 | Alice Johnson | BSCS-3A
+Amna | Amna | 2024
